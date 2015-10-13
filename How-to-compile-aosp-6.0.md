@@ -1,4 +1,3 @@
-# Setup
 An Ubuntu 14.04 setup is recommended. The following command should be used to install required packages:
 
 ```
