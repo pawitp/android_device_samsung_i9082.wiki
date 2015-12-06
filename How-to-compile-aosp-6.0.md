@@ -23,6 +23,8 @@ Within the current folder, create .repo/local_manifests/local.xml with the follo
   <project name="pawitp/android_device_samsung_i9082" path="device/samsung/i9082" remote="github" revision="aosp-6.0"/>
   <project name="pawitp/android_kernel_samsung_i9082" path="kernel/samsung/i9082" remote="github" revision="aosp-6.0"/>
   <project path="external/stlport" name="platform/external/stlport" revision="refs/tags/android-5.1.1_r24" />
+  <remove-project name="platform/external/chromium-webview"/>
+  <project name="pawitp/android_external_chromium-webview" path="external/chromium-webview" remote="github" revision="aosp-6.0"/>
 </manifest>
 ```
 
